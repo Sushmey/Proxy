@@ -9,6 +9,8 @@ Python in this repo. Run it with a local model (Ollama) or your own API key.
 This is a personal project. It runs on your machine, stores its data in local
 files, and has no hosted service behind it.
 
+🎥 **Demo video: [Watch it on YouTube](https://www.youtube.com/watch?v=KaTsWoHz5lg)**
+
 📖 [Docs can be found here](https://proxyagent.mintlify.site)! The same guides are in the
 [`docs/`](docs) folder.
 
