@@ -19,7 +19,7 @@ files, and has no hosted service behind it.
 - **Calendar and reminders:** create, move, and cancel events; list what's coming up.
 - **Inbox search:** find and read emails in one or more Gmail inboxes.
 - **Places** (optional, needs a free Mapbox key) and **web search** (optional, needs a free Tavily key).
-- **Shopping** (optional, demo only): finds an item, adds it to your cart, and asks you to confirm. Real orders are off.
+- **Shopping** (optional, disabled by default): finds an item, adds it to your cart, and asks you to confirm. Real orders are off.
 - **Several people on one bot:** friends you approve connect their own calendar and inbox; each person only ever touches their own accounts.
 
 ## Requirements
